@@ -1,10 +1,10 @@
 # All concepts
 
-[Made of Concepts](README.md) · [Recipes](recipes/README.md) · [Guide](GUIDE.md) · [Sources](SOURCES.md)
+[Made of Concepts](README.md) · [Recipes](recipes/README.md) · [Guide](GUIDE.md) · [Sources](SOURCES.md) · [Reuse decisions](REUSE.md)
 
 Start with a [recipe](recipes/README.md) for a whole interaction. Search below by purpose, English name or German term for a single behavior.
 
-[Machine-readable catalog](catalog.tsv) · UTF-8, tab-separated, one entry per line. The first five rows after the header are recipes. Paths are relative to the repository root. The aliases field lists comma-separated search terms. Check the linked entry for precise behavior.
+[Machine-readable catalog](catalog.tsv) · UTF-8, tab-separated, one entry per line. The first five rows after the header are recipes. Paths are relative to the repository root. Aliases include original design names. For Registering, check the project name to distinguish usernames from event occurrences. Check the linked entry for precise behavior.
 
 ## Delayed results and publication
 

@@ -8,6 +8,8 @@ Draw attention to a condition that changes how information should be read.
 
 **Rule and variations.** The message must stay within the evidence. Products choose severity, audience and acknowledgement.
 
-**Source comparison.** [Alerting](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/concept/alerting/spec.md). An addressed alert that persists until acknowledged is useful when someone must respond. A status that disappears when data is refreshed has a different end condition.
+**Acknowledgement required.** Use [Alerting](../upstream/sync-engine/Alerting.md) for this variant. The same recipient and cause identify one alert. A repeat for the same subject returns it. Reusing the cause for a different subject fails. Only the recipient can acknowledge the open alert.
+
+**Application choices.** A stale-data banner can disappear when a fresh check succeeds. Acknowledging a warning records that someone saw it. The data may still be stale.
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

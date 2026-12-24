@@ -8,7 +8,9 @@ Remove specified material and track what remains to be cleared.
 
 **Rule and variations.** Pending removal remains visible. Products define the affected copies and which minimal evidence may remain.
 
-**Source comparison.** [Trashing](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/concept/trashing/spec.md). This variation adds a window for restoring an item before permanent removal. It cannot cover a requirement for immediate irreversible deletion on its own.
+**Reversible removal.** Use [Trashing](../upstream/sync-engine/Trashing.md) for this variant. Trash an item, restore it, then trash it again. Purging the second removal makes restoration impossible. The model tracks item disposition.
+
+**Application choices.** For delayed cleanup, give each removal its own identity so the first cleanup cannot purge the second removal. Track the deadline and outstanding copies separately. A purge flag alone cannot prove erasure. Skip the undo phase for immediate removal.
 
 **Recipe.** [Recoverable deletion](../recipes/recoverable-deletion.md)
 

@@ -8,4 +8,6 @@ Produce a prediction or generated answer from supplied input and a selected mode
 
 **Rule and variations.** Output alone establishes neither truth nor authority to act. Products choose acceptable formats and evaluation criteria.
 
+**Streaming answers.** One worker takes a pending question. Only its worker may extend the partial answer. Present a stopped answer as incomplete. A concluded answer still needs an independent assessment before it can support a decision. See [Reasoning](../upstream/conceptbox/Reasoning.md).
+
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

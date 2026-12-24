@@ -8,7 +8,9 @@ Permit a specific proposal or transition once its conditions hold.
 
 **Rule and variations.** Approval cannot silently transfer to a changed proposal. Products choose required evidence and who can approve.
 
-**Source comparison.** [Approving](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/concept/approving/spec.md). Use this variation when a second person must decide. It disallows self-approval. A rule-based approval with no assigned reviewer has a different decision maker.
+**Assigned reviewer.** Use [Approving](../upstream/sync-engine/Approving.md) for this variant. A requester names a different reviewer. Only one review per subject can be pending. The reviewer can approve it or give a reason for rejection. The requester can withdraw it. A second decision fails.
+
+**Application choices.** Use the proposal and revision together as the subject. Approval of draft 7 leaves draft 8 unapproved. The owner checks that binding again at publication. Automated approval needs its own decision rule.
 
 **TypeScript example.** [MIT Sync Engine · in-memory implementation at `86145eb4`](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/concept/approving/approving.memory.ts). Indexes pending reviews by subject and reviewer. Durable storage is a separate choice.
 

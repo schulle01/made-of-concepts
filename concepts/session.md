@@ -8,6 +8,8 @@ Keep related interactions in a consistent context for a limited span.
 
 **Rule and variations.** An interaction cannot silently switch to a different participant or account. Products choose duration and renewal conditions.
 
-**Source comparison.** [Sessioning](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/concept/sessioning/spec.md). Expiring access for an identified subject is one kind of session. A session that binds a tool profile also has to preserve that choice across steps.
+**Fixed lifetime.** Use [Sessioning](../upstream/sync-engine/Sessioning.md) for this variant. A session resolves to one subject before its cutoff. At the cutoff or after explicit termination it no longer resolves. Ending one session leaves the subject’s other sessions alone.
+
+**Application choices.** If the session also selects a tool profile, record that choice separately. A change of profile must not redirect a result already in flight.
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

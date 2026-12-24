@@ -10,6 +10,8 @@ Keep a result tied to the work that requested it, even when the user has moved o
 
 **Rule.** An unmatched return changes nothing. A late return cannot recreate a deleted target or overwrite newer work. The product chooses the relevant inputs and whether it may retain a superseded result.
 
+**A delayed answer.** A prompt identifies the question and its subject. Also bind the input revision when dispatching it. If two revisions of the same subject have pending prompts, matching the subject alone can attach yesterday’s answer to today’s edit. See [Reasoning](../upstream/conceptbox/Reasoning.md).
+
 **Recipe.** [Delayed work](../recipes/delayed-work.md)
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

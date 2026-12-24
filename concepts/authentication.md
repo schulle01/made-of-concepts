@@ -8,6 +8,8 @@ Establish who is participating in an interaction.
 
 **Rule and variations.** An unverified claim cannot establish the actor. Products choose the evidence and when to check again.
 
-**Source comparison.** [Authenticating](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/concept/authenticating/spec.md). A concrete specialization for password-based sign-in. A service relying on an external identity provider can leave the verification method to that provider.
+**Password sign-in.** Use [Authenticating](../upstream/sync-engine/Authenticating.md) for this variant. Registration establishes a unique username. A successful password change invalidates the old password for the next sign-in. An unsuccessful attempt establishes no identity.
+
+**Application choices.** A product may delegate verification to an identity provider. Decide separately whether changing the password ends existing [sessions](session.md). The example’s length limits are product choices.
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)
