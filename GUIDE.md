@@ -10,30 +10,36 @@ Write one sentence about what a person should be able to do. Include the situati
 
 ## 2. Find an existing behavior
 
-Start with [recipes](recipes/README.md). Open the closest match and follow the relevant concept links. For a single behavior or a gap, search the [index](INDEX.md) or filter [catalog.tsv](catalog.tsv) by name, German term, aliases or purpose. Try booking, holding and claiming.
+Start with [recipes](recipes/README.md). Open the closest match and follow the relevant concept links. For a single behavior or a gap, search the [index](INDEX.md) or filter [catalog.tsv](catalog.tsv) by name, German term, aliases or purpose. Try booking, claiming or an original design name such as Reserving. Follow the local specification only when its variant fits.
 
 If the behavior is still missing, check the [current external collections](SOURCES.md) as part of this design task. Agents should start this lookup automatically within their existing access. An earlier search may predate a useful addition.
 
-Compare the purpose, remembered state, allowed actions and response to a conflict. Ask what would happen on a second request, cancellation or late reply. A short walkthrough is enough for design.
+Compare the purpose, remembered state, allowed actions and response to a conflict. Follow a second request, cancellation or late reply through the model. Can the state represent the outcome and can a reader see it? [Approval](concepts/approval.md) adds a missing withdrawal state. A short walkthrough is enough for design.
 
-## 3. Reuse the smallest useful part
+## 3. Choose what to reuse
 
-| What you find | What to do |
+Prefer a complete design when it explains the purpose, state, actions and a difficult case well enough to predict what happens. Check the [reuse decisions](REUSE.md) for examples.
+
+| Fit | What to do |
 | --- | --- |
-| The source already describes the required behavior. | Link it directly. Keep the product-specific choices in the application design. |
-| One rule differs. | Cite the source and explain what changes and why. |
-| Several behaviors work together. | Name the trigger, participating concepts, responsible component and outcome. |
-| A gap remains after searching. | Describe the missing behavior locally. Add it to the library when it is useful beyond that product. |
+| The rules match. | Adopt the full specification for that case. Name what a unit, actor and operation mean in this product. |
+| A rule is missing. | Use the matching part. State the extra rule and show the outcome it changes. |
+| Both designs are useful but disagree. | Keep named variants. Give a scenario that tells the reader which one to choose. |
+| No useful match. | Keep or write an independent design. Record the gap so others can revisit it. |
 
-A reference to a design does not require code reuse. A design can be used without adopting the author’s language, framework or service. Review any implementation and its terms separately before using it. No sample implementation or advance simulation is needed to describe a concept.
+**For the library.** When redistribution is permitted, include a strong specification unchanged with its [source and license](upstream/README.md). Keep local decisions outside that file. If rights are missing or unclear, link to the source and describe your own requirements independently. See [Contributing](CONTRIBUTING.md).
+
+**For an application.** Use a recipe to show how behaviors cooperate. Identify who acts, when and under what conditions. A design needs no code or simulation. Choose any implementation separately and check its terms.
 
 ## 4. Record the application decision
 
-> When a reader requests a room, the booking component applies [Reservation](concepts/reservation.md) to one room and one fixed time slot. It confirms the first claim and refuses a competing claim. Cancelling releases the slot.
+> When a reader requests a room, the booking component applies [Reservation](concepts/reservation.md) to one room and one fixed time slot. It holds the slot for the first successful claimant and refuses competing claims. Cancelling an active hold releases the slot.
 
-The [MIT Reserving design](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/concept/reserving/spec.md) already covers exclusive claims. This application chooses what counts as a unit. If bookings use arbitrary overlapping intervals, equality of slot identifiers is insufficient. The booking component must then check overlap.
+[Reserving](upstream/sync-engine/Reserving.md) covers exclusive claims. A second claim on an occupied unit fails, even for the same person. Our [booking recipe](recipes/time-limited-holds.md) first checks the request identity. When the original reply is lost, the same request gets its recorded outcome. This extra rule belongs to the booking component.
 
-For a hold that expires, combine [Deadline](concepts/deadline.md) with [Reservation](concepts/reservation.md). On a competing request, the booking component checks the current hold and its deadline together. If the hold has lapsed and remains unconfirmed, it releases it before deciding on the new claim. A delayed cleanup must leave a replacement booking intact.
+A confirmed booking consumes this particular slot in the adopted variant. For arbitrary overlapping intervals, checking slot identities alone would miss a conflict. The booking component must then check overlap.
+
+For a hold that expires, combine [Deadline](concepts/deadline.md) with [Reservation](concepts/reservation.md). On a competing request, the booking component checks the current hold and its deadline together. If the hold has lapsed and remains unconfirmed, the owner releases that hold before deciding on the new claim. This is an extra authority for expiry, distinct from cancellation by the holder. A delayed cleanup must leave a replacement booking intact.
 
 ## 5. Follow the decision through change
 

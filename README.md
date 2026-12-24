@@ -67,6 +67,8 @@ If you already have a brief and prototype, the [design guide](GUIDE.md) shows ho
 
 **Who proposes a change? Who can commit it?** An assistant can classify a request, ask a follow-up question and propose a change. Giving it those tasks still leaves a decision about who may write the record. Naming that owner helps someone investigating a failure distinguish a poor recommendation from an invalid update.
 
+[See all 59 reuse decisions](REUSE.md) or go straight to the [17 complete specifications](upstream/README.md) we selected. The linked concept pages separate reusable rules from product choices.
+
 **Reuse can stop at the idea.** Two applications can reuse the same behavior, reuse a recipe, or share an implementation. Each choice stands on its own. For instance, [Reservation](concepts/reservation.md) compares two existing models and links to a TypeScript example. A team using another language can keep the rule and choose its own implementation.
 
 We judge a proposed simplification by following the same scenario at the same level of detail. Count internal calls as well as public ones. Ask which components must change when a rule changes and where a maintainer would investigate a failure. We use this comparison to challenge a design. We have yet to measure how much development time it saves across projects.
@@ -94,11 +96,13 @@ See [sources and licenses](SOURCES.md) for the collections, tools and examples w
 
 ## Find a missing concept or contribute
 
-Start with the [index](INDEX.md) or [machine-readable catalog](catalog.tsv). If a behavior is missing, check the [current source collections](SOURCES.md). A direct link and a short explanation of the fit may be all that is needed. A source comparison records what we examined. Entries without one make no claim of novelty.
+Start with the [index](INDEX.md) or [machine-readable catalog](catalog.tsv). If a behavior is missing, check the [current source collections](SOURCES.md). Use the [guide](GUIDE.md) to adopt a full design, extend a partial match or document a distinct variant. A source comparison records what we examined. Entries without one make no claim of novelty.
 
 [Suggest a change](CONTRIBUTING.md) · [Browse sources](SOURCES.md) · [Read the guide](GUIDE.md)
 
 ## License
+
+The [third-party specifications](upstream/README.md) keep their original Apache-2.0 or MIT terms. The following CC license covers our own material.
 
 Our concepts, recipes, guides, catalog, diagrams, illustrations and worked design examples are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You can share and adapt them, including commercially. When sharing, credit the creators, link to the source and license, keep supplied notices and indicate any changes.
 

@@ -16,6 +16,7 @@ Use the live collections for new searches. Repository comparisons and license li
 | [Déjà Vu](https://deja-vu-platform.com/catalog) | Browse by purpose, then open the linked documentation or source. | Compare what each participant can do. A matching name can hide a different purpose, as in [Scheduling](concepts/scheduling.md). | [MIT](https://github.com/deja-vu-platform/deja-vu/blob/f10593a34606de750702037052baa41649e3620b/LICENSE) for the repository |
 | [Software Concept Design Forum](https://forum.essenceofsoftware.com/c/concept-catalog/5) | Search the concept catalog and read the discussion. | Look for alternate names, counterexamples and distinctions. A community suggestion may need a more precise rule. | Authors set permissions for their posts. See the [forum terms](https://forum.essenceofsoftware.com/tos). |
 | [Software Concepts · Alcino Cunha](https://github.com/alcinocunha/SoftwareConcepts) | Compare the concept and application indexes. | Formal models help distinguish which actions are allowed and what must remain true. See [Reservation](concepts/reservation.md). | No license found at [the reviewed revision](https://github.com/alcinocunha/SoftwareConcepts/tree/87d3e6df6eb0af2509da15f2d9b194a6fe6f4489). |
+| [Software concept catalog · Denis Papathanasiou](https://github.com/dpapathanasiou/concept-catalog) | Compare [tasks](https://github.com/dpapathanasiou/concept-catalog/blob/a5286cb616d380de4d7a1932ab90fb6a57acb2a6/concepts/todo.als) and [labels](https://github.com/dpapathanasiou/concept-catalog/blob/a5286cb616d380de4d7a1932ab90fb6a57acb2a6/concepts/label.als). | Completing a task and finding labeled items are distinct operations. | [MIT](https://github.com/dpapathanasiou/concept-catalog/blob/a5286cb616d380de4d7a1932ab90fb6a57acb2a6/LICENSE) |
 
 ## Method and examples
 
@@ -29,6 +30,6 @@ Use the live collections for new searches. Repository comparisons and license li
 
 ## What a link means
 
-A source comparison identifies a fit, a partial match or a difference in purpose. It does not imply endorsement or use of the linked software. Source comparisons were added after drafting these entries. An entry without a comparison makes no claim of novelty.
+A source comparison identifies a fit, a partial match or a difference in purpose. It does not imply endorsement or use of the linked software. The initial entries preceded these comparisons. See the [decisions](REUSE.md) and [bundled specifications](upstream/README.md) for what we later adopted. An entry without a comparison makes no claim of novelty.
 
-If a current source covers a missing behavior completely, use its link and record the application choices. There is no need to maintain a second copy here.
+Use the [guide](GUIDE.md) to choose between adopting a design, extending it, keeping a distinct variant and citing a reference. Check the original terms before bringing material into this library.

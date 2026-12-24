@@ -4,11 +4,11 @@ recipes/delayed-work.md	Delayed work	Verspätete Ergebnisse	late result, async j
 recipes/controlled-publication.md	Controlled publication	Kontrollierte Veröffentlichung	publish, approval, Freischaltung	Activate only the intended approved revision
 recipes/scheduled-imports.md	Scheduled imports	Geplanter Import	feed sync, recurring import, Datenabgleich	Handle missing entries and incomplete feeds
 recipes/recoverable-deletion.md	Recoverable deletion	Widerrufbare Löschung	undo delete, trash, Papierkorb	Allow undo until the removal deadline
-concepts/job-binding.md	Job Binding	Auftragsbindung	request correlation, late result, Auftragszuordnung	Apply a result only to its original target and basis
+concepts/job-binding.md	Job Binding	Auftragsbindung	request correlation, late result, Auftragszuordnung, Reasoning	Apply a result only to its original target and basis
 concepts/versioning.md	Versioning	Versionierung	revision, snapshot, Fassung	Detect stale changes and distinguish earlier states
-concepts/authorization.md	Authorization	Autorisierung	permission, access control, Berechtigung	Decide who may act now
+concepts/authorization.md	Authorization	Autorisierung	permission, access control, Berechtigung, Sharing	Decide who may act now
 concepts/publication.md	Publication	Veröffentlichung	publish, activation, Freischaltung	Control which revision reaches an audience
-concepts/conversation.md	Conversation	Konversation	thread, chat, Gesprächsverlauf	Keep an exchange understandable across visits
+concepts/conversation.md	Conversation	Konversation	thread, chat, Gesprächsverlauf, Commenting	Keep an exchange understandable across visits
 concepts/template.md	Template	Vorlage	preset, starter, Muster	Start from a reusable example
 concepts/navigation.md	Navigation	Navigation	focus, wayfinding, Tastatursteuerung	Move between views while retaining orientation
 concepts/detail-view.md	Detail View	Detailansicht	drilldown, item view, Einzelansicht	Inspect one item in context
@@ -18,12 +18,12 @@ concepts/bookmark.md	Bookmark	Lesezeichen	pin, favorite, Merker	Save an item for
 concepts/record.md	Record	Akte	case file, dossier, Fallakte	Keep facts and decisions for one subject together
 concepts/process-instance.md	Process Instance	Vorgang	workflow, run, Ablauf	Track one course of work to its outcome
 concepts/archiving.md	Archiving	Archivierung	archive, reopen, Ablage	Retain inactive items outside active work
-concepts/deadline.md	Deadline	Frist	expiry, cutoff, Ablaufdatum	Determine when a time limit is reached
-concepts/deletion.md	Deletion	Löschung	erase, removal, Löschen	Remove scoped material and track remaining copies
+concepts/deadline.md	Deadline	Frist	expiry, cutoff, Ablaufdatum, Expiring	Determine when a time limit is reached
+concepts/deletion.md	Deletion	Löschung	erase, removal, Löschen, Trashing	Remove scoped material and track remaining copies
 concepts/job.md	Job	Auftrag	request, task, Arbeitsauftrag	Hand over work with a traceable outcome
-concepts/read-model.md	Read Model	Lesemodell	projection, query view, Lesesicht	Derive a view for a specific question
+concepts/read-model.md	Read Model	Lesemodell	projection, query view, Lesesicht, Auditing	Derive a view for a specific question
 concepts/validation.md	Validation	Validierung	constraints, acceptance check, Plausibilitätsprüfung	Check a proposal against acceptance conditions
-concepts/selection.md	Selection	Auswahl	choose, subset, Vorauswahl	Restrict work to chosen items
+concepts/selection.md	Selection	Auswahl	choose, subset, Vorauswahl, Selecting	Restrict work to chosen items
 concepts/dialogue.md	Dialogue	Dialog	conversation turn, exchange, Gespräch	Move toward a goal across turns
 concepts/clarification.md	Clarification	Klärung	follow-up, question, Rückfrage	Resolve ambiguity before deciding
 concepts/research.md	Research	Recherche	search, discovery, Suche	Find candidates and expose coverage gaps
@@ -32,32 +32,32 @@ concepts/retraction.md	Retraction	Rücknahme	withdraw assertion, correction, Kor
 concepts/catalogue.md	Catalogue	Katalog	catalog, inventory, Verzeichnis	Find curated entries by identity or attribute
 concepts/dataset.md	Dataset	Datenbestand	snapshot, collection, Datensatz	Describe a collection and its coverage
 concepts/retrieval.md	Retrieval	Abruf	fetch, download, Quellenabruf	Obtain material with an explicit outcome
-concepts/import.md	Import	Import	ingest, batch load, Einlesen	Stage incoming material and expose gaps
-concepts/evidence.md	Evidence	Nachweis	proof, citation, Beleg	Trace a claim to its source
+concepts/import.md	Import	Import	ingest, batch load, Einlesen, Sync Engine Registering	Stage incoming material and expose gaps
+concepts/evidence.md	Evidence	Nachweis	proof, citation, Beleg, Auditing	Trace a claim to its source
 concepts/freshness-evidence.md	Freshness Evidence	Aktualitätsnachweis	last checked, recency, Prüfdatum	Show when and how far data was confirmed
-concepts/status-notice.md	Status Notice	Statushinweis	warning, indicator, Warnhinweis	Make a condition visible alongside the data
+concepts/status-notice.md	Status Notice	Statushinweis	warning, indicator, Warnhinweis, Alerting	Make a condition visible alongside the data
 concepts/validity.md	Validity	Gültigkeit	applicability, effective date, Geltungszeitraum	Check whether a statement applies on a date
-concepts/classification.md	Classification	Klassifikation	screening, categorization, Einordnung	Assign categories for further handling
+concepts/classification.md	Classification	Klassifikation	screening, categorization, Einordnung, Labeling	Assign categories for further handling
 concepts/extraction.md	Extraction	Extraktion	parsing, capture, Auslesen	Obtain checkable statements from source material
-concepts/review.md	Review	Prüfung	inspection, scrutiny, Quellenkritik	Examine a proposal and highlight objections
+concepts/review.md	Review	Prüfung	inspection, scrutiny, Quellenkritik, Approving	Examine a proposal and highlight objections
 concepts/decision.md	Decision	Entscheidung	choice, verdict, Votum	Choose a course of action with reasons
-concepts/approval.md	Approval	Freigabe	sign-off, acceptance, Genehmigung	Permit a specific transition or proposal
+concepts/approval.md	Approval	Freigabe	sign-off, acceptance, Genehmigung, Approving	Permit a specific transition or proposal
 concepts/reconciliation.md	Reconciliation	Abgleich	reconcile, discrepancy, Versandklärung	Resolve differences with reliable evidence
 concepts/scheduling.md	Scheduling	Zeitplanung	recurrence, calendar, Terminplanung	Determine which work is due when
 concepts/timer.md	Timer	Zeitgeber	trigger, wake-up, Fälligkeit	Notify an owner when a time arrives
-concepts/worklist.md	Worklist	Arbeitsliste	queue, backlog, Warteschlange	Keep open items visible for action
+concepts/worklist.md	Worklist	Arbeitsliste	queue, backlog, Warteschlange, Alerting	Keep open items visible for action
 concepts/continuation.md	Continuation	Fortsetzung	checkpoint, continue, Weiterarbeit	Advance from confirmed progress
 concepts/resumption.md	Resumption	Wiederaufnahme	resume, restart, Wiederanlauf	Find interrupted work and check for safe continuation
-concepts/report.md	Report	Bericht	summary, totals, Auswertung	Summarize results with unresolved exceptions
+concepts/report.md	Report	Bericht	summary, totals, Auswertung, Tallying	Summarize results with unresolved exceptions
 concepts/configuration.md	Configuration	Konfiguration	settings, profile, Einstellungen	Resolve settings for a context
-concepts/session.md	Session	Sitzung	context, binding, Sitzungsbindung	Keep context consistent across related interactions
-concepts/reservation.md	Reservation	Reservierung	hold, booking, capacity, Kontingent	Prevent conflicting claims on limited capacity
-concepts/transfer.md	Transfer	Übertragung	delivery, dispatch, Versand	Move selected content and track delivery
+concepts/session.md	Session	Sitzung	context, binding, Sitzungsbindung, Sessioning	Keep context consistent across related interactions
+concepts/reservation.md	Reservation	Reservierung	hold, booking, capacity, Kontingent, Reserving	Prevent conflicting claims on limited capacity
+concepts/transfer.md	Transfer	Übertragung	delivery, dispatch, Versand, Storing	Move selected content and track delivery
 concepts/routing.md	Routing	Routing	route, gateway, Weiterleitung	Choose a permitted path to a destination
-concepts/inference.md	Inference	Inferenz	prediction, generation, Modellantwort	Produce candidate output from a model
-concepts/identity.md	Identity	Identität	subject, account, Konto	Recognize the same subject across interactions
-concepts/authentication.md	Authentication	Authentifizierung	sign-in, login, Anmeldung	Verify who is participating
-concepts/revocation.md	Revocation	Widerruf	revoke, withdrawal, Entzug	End authority including outstanding uses
+concepts/inference.md	Inference	Inferenz	prediction, generation, Modellantwort, Reasoning	Produce candidate output from a model
+concepts/identity.md	Identity	Identität	subject, account, Konto, ConceptBox Registering	Recognize the same subject across interactions
+concepts/authentication.md	Authentication	Authentifizierung	sign-in, login, Anmeldung, Authenticating	Verify who is participating
+concepts/revocation.md	Revocation	Widerruf	revoke, withdrawal, Entzug, Sharing	End authority including outstanding uses
 concepts/repository.md	Repository	Repository	storage contract, data access, Datenzugriff	Load and save records through one contract
 concepts/transaction.md	Transaction	Transaktion	atomic update, rollback, Atomarität	Commit related changes together or roll back
 concepts/persistence.md	Persistence	Persistenz	durability, store, Speicherung	Keep state after the writer exits
