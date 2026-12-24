@@ -2,9 +2,9 @@
 
 **Stop reinventing software behavior.** Made of Concepts (MoC) is a library of reusable design concepts, recipes and examples for product teams, developers and AI agents.
 
-![Three implementations of a room booking task might return one booking, create a duplicate or report an error on retry. Three designs following the Reservation rule all return the original booking.](assets/same-task.jpg)
+![Selecting seat 12A might highlight it, save a preference or book it immediately. With Reservation, the first customer holds 12A exclusively until payment confirms the booking or cancellation frees the seat.](assets/same-task.jpg)
 
-Imagine three developers implementing the same feature. The booking succeeds, but the reply gets lost. What happens when the app retries? Our [Reservation](concepts/reservation.md) concept gives all three a rule they can reuse. **A retry of the same request returns the original booking.** Each developer can choose how to implement it.
+A seat map can look identical in all three designs. The difference is **what you promise the customer**. If you only collect seating preferences, several people can request 12A. If you promise to keep 12A free for one person during checkout, start with [Reservation](concepts/reservation.md). Your team decides what confirms the booking and when the seat becomes available again.
 
 Explore the library here on GitHub. No installation required.
 
