@@ -10,3 +10,9 @@ Start with a design question. Look in the [index](INDEX.md), the [recipes](recip
 Keep [catalog.tsv](catalog.tsv) aligned with the entries. Put recipes first. Use the exact path and title, a German term, comma-separated aliases and a short purpose. Keep one row per entry. Check the counts and links in the README after additions.
 
 Use your own words and publicly shareable examples. Keep one subject per file. Check links and make sure a reader can follow the example without private context. A pull request should explain which design question the change helps answer. Small documentation contributions are welcome.
+
+## Licensing contributions
+
+Only submit material you have the right to license. You contribute original documentation, catalog entries, diagrams and illustrations under [CC BY 4.0](LICENSE). This includes concepts, recipes and worked design examples.
+
+You contribute original example code under the [MIT License](https://opensource.org/license/mit). Keep the code in its own directory with a complete MIT license file naming the copyright holder and year. Link to third-party implementations under their own terms.
