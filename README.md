@@ -4,7 +4,7 @@
 
 ![Three implementations of a room booking task might return one booking, create a duplicate or report an error on retry. Three designs following the Reservation rule all return the original booking.](assets/same-task.jpg)
 
-The booking went through, but the reply got lost. What should happen when the app tries again? Each ticket above represents a different implementation. The [Reservation](concepts/reservation.md) concept gives them a shared rule. **The same request gets the same booking back.** The code can differ.
+Imagine three developers implementing the same feature. The booking succeeds, but the reply gets lost. What happens when the app retries? Our [Reservation](concepts/reservation.md) concept gives all three a rule they can reuse. **A retry of the same request returns the original booking.** Each developer can choose how to implement it.
 
 Explore the library here on GitHub. No installation required.
 
