@@ -8,7 +8,7 @@ Remove specified material and track what remains to be cleared.
 
 **Rule and variations.** Pending removal remains visible. Products define the affected copies and which minimal evidence may remain.
 
-**Reversible removal.** Use [Trashing](../upstream/sync-engine/Trashing.md) for this variant. Trash an item, restore it, then trash it again. Purging the second removal makes restoration impossible. The model tracks item disposition.
+**Reversible removal.** Use [Trashing](../upstream/sync-engine/Trashing.md) for this variant. Trash an item, restore it, then trash it again. Purging the second removal makes restoration impossible. Read “active” in the specification as `KEPT`, both before the first removal and after a restore.
 
 **Application choices.** For delayed cleanup, give each removal its own identity so the first cleanup cannot purge the second removal. Track the deadline and outstanding copies separately. A purge flag alone cannot prove erasure. Skip the undo phase for immediate removal.
 

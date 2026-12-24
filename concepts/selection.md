@@ -8,7 +8,7 @@ Restrict a task to an explicit subset of available items.
 
 **Rule and variations.** A missing choice never expands the selection. Products choose defaults, cardinality and replacement rules.
 
-**One current item.** Use [Selecting](../upstream/sync-engine/Selecting.md) for this variant. Choose B after A in the same workspace and only B is current. Another workspace keeps its own choice. Clearing an empty selection fails.
+**One current item.** Use [Selecting](../upstream/sync-engine/Selecting.md) for this variant. Choose B after A in the same workspace and only B is current. Another workspace keeps its own choice. Replacement and clearing remove the old selection from both the stored and current sets. Clearing an empty selection fails.
 
 **Application choices.** For a private choice of two attachments, bind both references to the request. If one file disappears, report it before proceeding. Never substitute every available file for an empty selection.
 

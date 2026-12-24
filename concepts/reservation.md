@@ -8,7 +8,7 @@ Hold finite capacity for one operation until its use is settled.
 
 **Rule and variations.** A hold cannot be allocated twice. Products choose waiting rules, expiry and how to settle uncertain use.
 
-**Exclusive unit.** Use [Reserving](../upstream/sync-engine/Reserving.md) for this variant. For a seat on one departure, the first claim blocks a second. Cancellation requires the active claim and its holder. Fulfilment consumes that unit permanently. A later departure has a different unit.
+**Exclusive unit.** Use [Reserving](../upstream/sync-engine/Reserving.md) for this variant. For a seat on one departure, the first claim blocks a second. Cancellation requires the active claim and its holder. Read “cancelled” in the specification as `RELEASED`. The unit is available again. Fulfilment consumes that unit permanently. A later departure has a different unit.
 
 **Application choices.** A booking request can be retried after a lost reply. Look up the attempt before calling reserve again. The underlying operation refuses a second claim on a blocked unit. Reusing the same attempt for another seat is a conflict. For a pool of ten seats, a hold for three leaves seven available. Automatic expiry needs its own release rule. Keep uncertain consumption reserved until [reconciliation](reconciliation.md).
 

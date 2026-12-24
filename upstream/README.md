@@ -2,7 +2,7 @@
 
 [Reuse decisions](../REUSE.md) · [Guide](../GUIDE.md)
 
-The 17 specifications below are complete, unmodified Markdown files. Each link in the right column identifies the exact original file. When redistributing these files, carry the applicable license and notices with them. Mark any changes to Apache-licensed files prominently. Our [concept pages](../INDEX.md) explain the scope and any extra rules separately. No implementation is bundled.
+The 17 specifications below are complete, unmodified Markdown files. Each link in the right column identifies the exact original file. When redistributing these files, carry the applicable license and notices with them. Mark any changes to Apache-licensed files prominently. Our [concept pages](../INDEX.md) explain the scope and any extra rules separately. Read the local notes before applying a specification. For example, [Approval](../concepts/approval.md) supplies a missing withdrawal state. No implementation is bundled.
 
 ## Sync Engine Catalog
 

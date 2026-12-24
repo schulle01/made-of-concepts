@@ -14,7 +14,7 @@ Start with [recipes](recipes/README.md). Open the closest match and follow the r
 
 If the behavior is still missing, check the [current external collections](SOURCES.md) as part of this design task. Agents should start this lookup automatically within their existing access. An earlier search may predate a useful addition.
 
-Compare the purpose, remembered state, allowed actions and response to a conflict. Ask what would happen on a second request, cancellation or late reply. A short walkthrough is enough for design.
+Compare the purpose, remembered state, allowed actions and response to a conflict. Follow a second request, cancellation or late reply through the model. Can the state represent the outcome and can a reader see it? [Approval](concepts/approval.md) adds a missing withdrawal state. A short walkthrough is enough for design.
 
 ## 3. Choose what to reuse
 

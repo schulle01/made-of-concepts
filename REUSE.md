@@ -6,13 +6,12 @@ These decisions cover the 59 concepts in this review. A match concerns behavior 
 
 We compared the Sync Engine catalog (16 concepts and three recipes), 19 Déjà Vu entries, nine Software Concepts models and ten ConceptBox designs. We also consulted the Software Concept Design Forum and the [Alloy task and label examples](https://github.com/dpapathanasiou/concept-catalog/tree/a5286cb616d380de4d7a1932ab90fb6a57acb2a6/concepts) (references only). A missing match is limited to this review. The table names the most useful comparison or explains the gap.
 
-## Adopt (8)
+## Adopt (7)
 
 Use the complete specification for the named variant. The concept page explains its limits.
 
 | Concept | Comparison | Decision |
 | --- | --- | --- |
-| [Approval](concepts/approval.md) | [Approving](upstream/sync-engine/Approving.md) | Reviewer and requester must differ. Bind the subject to the exact proposal revision. |
 | [Authentication](concepts/authentication.md) | [Authenticating](upstream/sync-engine/Authenticating.md) | The model covers password registration, verification and change. External sign-in can use a provider. |
 | [Deadline](concepts/deadline.md) | [Expiring](upstream/sync-engine/Expiring.md) | The deadline has lapsed at the cutoff. A timer and the effect of expiry remain separate. |
 | [Deletion](concepts/deletion.md) | [Trashing](upstream/sync-engine/Trashing.md) | Restore and purge cover the undo phase. Track physical copies separately. |
@@ -21,12 +20,13 @@ Use the complete specification for the named variant. The concept page explains 
 | [Session](concepts/session.md) | [Sessioning](upstream/sync-engine/Sessioning.md) | Expiry and termination fit subject sessions. Retain the selected profile separately. |
 | [Status Notice](concepts/status-notice.md) | [Alerting](upstream/sync-engine/Alerting.md) | An addressed alert needs acknowledgement. A status banner can clear on refresh. |
 
-## Extend (16)
+## Extend (17)
 
 Keep our design and add a concrete rule or scenario. A linked model covers part of the behavior. Job and Bookmark use original examples with external references.
 
 | Concept | Comparison | Decision |
 | --- | --- | --- |
+| [Approval](concepts/approval.md) | [Approving](upstream/sync-engine/Approving.md) | Add the missing withdrawn state so a fresh request is possible and history preserves the earlier outcome. |
 | [Authorization](concepts/authorization.md) | [Sharing](upstream/conceptbox/Sharing.md) | Check independent grants and the requested action after a share is removed. |
 | [Bookmark](concepts/bookmark.md) | [Favorite](https://forum.essenceofsoftware.com/t/favorite-media-in-which-a-user-saves-item-for-later-review/30) | A saved shortcut has no public score and grants no continuing access. |
 | [Classification](concepts/classification.md) | [Labeling](upstream/sync-engine/Labeling.md) | Keep assignments on rename and record the criteria used to make them. |
