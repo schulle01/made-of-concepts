@@ -2,12 +2,16 @@
 
 Recognize the same subject across interactions even when display attributes change.
 
-**State.** Issuer, subject identifier, identifying attributes and lifecycle status.
+[Full specification](../specifications/Identifying.md)
 
-**Actions and principle.** Register a subject, resolve it again after a name change and distinguish it from a different subject with the same name.
+**Principle.** Two directories issue the same subject key to different people named River. One person changes their name. Each original issuer and key still resolves to its own identity.
 
-**Rule and variations.** A shared display name cannot establish identity. Products choose the scope in which identifiers are unique.
+**Variations.** Choose the identifier namespace and retirement policy. This variant assumes a retired key cannot be reassigned. Recycled keys need a generation as well.
 
-**Names and subjects.** A local directory can give one username to one user. Two issuers may both register “river”. Keep their subject identifiers distinct even if both display the same name. A renamed profile keeps its original identity. See ConceptBox [Registering](../upstream/conceptbox/Registering.md).
+**Composition.** The directory owner accepts verified issuer data, orders name changes and checks active status before use. A repeated registration cannot undo a rename or retirement. [Authentication](authentication.md) establishes who is present.
+
+**Another use.** A museum and a library both issue card 17. Reprinting the library card after a name change preserves its borrowing history without joining the museum record.
+
+**References.** ConceptBox [Registering](../upstream/conceptbox/Registering.md) covers local username uniqueness. Here the stable pair is issuer and key.
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

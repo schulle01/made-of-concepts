@@ -2,12 +2,16 @@
 
 Let another person check which source supports a specific statement.
 
-**State.** Claim, source identity and version, location, relevant passage and observation time.
+[Full specification](../specifications/Citing.md)
 
-**Actions and principle.** Locate a passage, connect it to the claim and let a reviewer trace the claim back to the same material.
+**Principle.** A reviewer cites one paragraph of a policy to support a claim. A new edition changes the wording. The reviewer can still identify the paragraph and the person who checked it. Repeating the check report adds no second entry.
 
-**Rule and variations.** A citation supports only what the cited material establishes. Products choose acceptable sources, precision and retention.
+**Variations.** Choose acceptable sources, location precision and retention. A citation supports only what its passage establishes. A judgment about sufficiency needs separate criteria.
 
-**Observation history.** Record a check as an event with an actor, target and position in a trail. Receiving the same event twice adds one entry. Different details under the same event identity require investigation. Keep the cited version and passage alongside the event so a reviewer can check the claim. See [Auditing](../upstream/sync-engine/Auditing.md).
+**Composition.** The checker supplies the actor, target, time and passage from the exact source version. The evidence owner assigns consecutive positions within each trail, recording one citation per (trail, event) pair. After a lost reply, look up that pair. Investigate conflicting details before using the citation. The [reviewer](review.md) owns the judgment.
+
+**Another use.** A conservator cites a dated inspection photograph and its marked area. A later photograph leaves the earlier observation intact.
+
+**References.** [Auditing](../upstream/sync-engine/Auditing.md) orders events by trail. This extension also preserves the exact passage and checks every supplied detail on replay. See the [reuse decision](../REUSE.md).
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

@@ -2,7 +2,7 @@
 
 Use this template for every new or behavior-changing **local** concept. Start with the [reuse guide](GUIDE.md). Keep a matching [upstream specification](upstream/README.md) intact. Document a local extension separately and specify the behavior it owns. A link correction or a product example alone needs no new specification.
 
-Write two files. The short page helps people choose. The specification lets a reader predict what happens. Existing short entries remain discoverable as they are upgraded.
+Every concept has two parts. The short page helps people choose. The specification lets a reader predict what happens. For an exact match, point **Full specification** to the unchanged upstream file and name the adopted variant. For a local design, write the specification below.
 
 ## 1. Concept page
 
@@ -74,7 +74,7 @@ Replace the example's names, uniqueness and duplicate policy with the actual dom
 
 ## 3. Review before accepting
 
-Run `sync-engine check-design specifications/*.md` with [MIT-SDG Sync Engine](https://github.com/mit-sdg/sync-engine) (baseline `@mit-sdg/sync-engine` 1.2.0). This checks form. A reviewer must also answer these questions from the text alone.
+Run `sync-engine check-design specifications/*.md` with [MIT-SDG Sync Engine](https://github.com/mit-sdg/sync-engine) (baseline `@mit-sdg/sync-engine` 1.2.0). Pass the original paths of adopted definitions to the same command. This checks form. A reviewer must also answer these questions from the text alone.
 
 1. **Boundary.** Which plausible wrong design does the purpose rule out? Can this concept deliver the stated benefit using only its own state and explicit inputs?
 2. **State.** Who owns each fact? Declare identities, alternatives, multiplicity and enforceable uniqueness in Simple State Form. Express remaining invariants as `Rule:` lines. What is permanent, reversible or deliberately absent?

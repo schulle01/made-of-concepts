@@ -67,7 +67,7 @@ If you already have a brief and prototype, the [design guide](GUIDE.md) shows ho
 
 **Who proposes a change? Who can commit it?** An assistant can classify a request, ask a follow-up question and propose a change. Giving it those tasks still leaves a decision about who may write the record. Naming that owner helps someone investigating a failure distinguish a poor recommendation from an invalid update.
 
-[See all 59 reuse decisions](REUSE.md) or go straight to the [17 complete specifications](upstream/README.md) we selected. The linked concept pages separate reusable rules from product choices.
+Every [concept in the index](INDEX.md) has a short page and a full specification. Seven use an existing MIT-SDG design directly. The other 52 have local specifications, including 17 that build on a related design. See the [59 reuse decisions](REUSE.md) and [17 original source files and licenses](upstream/README.md).
 
 **Reuse can stop at the idea.** Two applications can reuse the same behavior, reuse a recipe, or share an implementation. Each choice stands on its own. For instance, [Reservation](concepts/reservation.md) compares two existing models and links to a TypeScript example. A team using another language can keep the rule and choose its own implementation.
 
@@ -98,7 +98,7 @@ See [sources and licenses](SOURCES.md) for the collections, tools and examples w
 
 Start with the [index](INDEX.md) or [machine-readable catalog](catalog.tsv). If a behavior is missing, check the [current source collections](SOURCES.md). Use the [guide](GUIDE.md) to adopt a full design, extend a partial match or document a distinct variant. A source comparison records what we examined. Entries without one make no claim of novelty.
 
-[Suggest a change](CONTRIBUTING.md) · [Concept template and five examples](TEMPLATE.md) · [Browse sources](SOURCES.md) · [Read the guide](GUIDE.md)
+[Suggest a change](CONTRIBUTING.md) · [Concept template](TEMPLATE.md) · [Browse sources](SOURCES.md) · [Read the guide](GUIDE.md)
 
 ## License
 

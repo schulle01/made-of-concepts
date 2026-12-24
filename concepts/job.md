@@ -2,16 +2,16 @@
 
 Hand over a bounded piece of work with a traceable outcome.
 
-**State.** Request identity, issuer, scope, permitted effect and status.
+[Full specification](../specifications/Commissioning.md)
 
-**Actions and principle.** Issue a request, let the responsible party check and accept it, then report completion or refusal for that request.
+**Principle.** Two people open the same unassigned task. When Jo accepts first, Lee sees Jo as the assignee. Jo can repeat the acceptance without taking on another job. A separate report records completion or refusal.
 
-**Rule and variations.** Receipt alone never proves completion. Products define authority, cancellation and repeated-request handling.
+**Variations.** Choose who may accept and which effects are permitted. This design allows the assignee to decline after checking the work. Cancellation or reassignment needs a rule for late results.
 
-**Claiming a task.** Two people open the same unassigned task. Once one claim succeeds, show the current assignee to the other person. A repeated acceptance by the first person refers to the same job. Completion still needs a separate outcome.
+**Composition.** The issuer supplies a stable request identity, scope and permitted effect. The worker checks the scope before accepting. The target owner checks [authority](authorization.md) at the effect, applies it once per request and records the result. After a lost reply, check that record before retrying. [Job Binding](job-binding.md) preserves the input revision.
 
-**Source comparison.** [Déjà Vu Task](https://github.com/deja-vu-platform/deja-vu/blob/f10593a34606de750702037052baa41649e3620b/packages/catalog/task/README.md). Claiming and completing a task are useful when a person takes responsibility. A repeated request for automated work also needs a stable request identity.
+**Another use.** A library requests a scan of one chapter. The technician can report that the binding is too fragile. Receiving the request alone says nothing about whether a scan exists.
 
-**Recipe.** [Delayed work](../recipes/delayed-work.md)
+**References.** [Déjà Vu Task](https://github.com/deja-vu-platform/deja-vu/blob/f10593a34606de750702037052baa41649e3620b/packages/catalog/task/README.md) covers claiming and completing a task. This design also identifies repeated requests for automated work and retains a refusal. See [Delayed work](../recipes/delayed-work.md). See [Reuse decisions](../REUSE.md).
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

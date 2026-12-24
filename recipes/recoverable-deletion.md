@@ -14,7 +14,7 @@ The item owner controls pending removal, undo and final deletion. A cleanup time
 
 1. On an authorized request, remove the item from ordinary use and record a new removal identity with an undo deadline.
 2. On undo, match the pending removal and check authority and time. Restore the item and cancel that particular removal.
-3. At cleanup, recheck the same removal identity, current state and cutoff together. Once undo is closed, remove the required copies and track outstanding work.
+3. At cleanup, the owner checks the removal identity, current authority, pending state and cutoff in the same decision that ends undo and commits the purge. Remove the required copies and track outstanding work against that decision.
 
 ## What can go wrong?
 

@@ -2,14 +2,16 @@
 
 Keep outstanding items visible and selectable for action.
 
-**State.** Items, eligibility, order, progress and current disposition.
+[Full specification](../specifications/ListingWork.md)
 
-**Actions and principle.** Add an unresolved item, select it for handling, check its current state and remove it from the open list once settled.
+**Principle.** A reviewer selects a pending item and acknowledges its reminder. The review stays on the list. A withdrawal removes it from the open list even if a reminder remains.
 
-**Rule and variations.** Selecting an item alone cannot complete it. Products choose prioritization, assignment and conflict handling.
+**Variations.** Choose priorities, eligibility and assignment rules. Selection here is a read of current progress. Exclusive handling needs a separate claim.
 
-**Missing reminders.** If a pending review has no alert record, create one for the assigned reviewer using the review identity as the cause. Replaying a cause returns the existing alert, even after acknowledgement. Keep unfinished reviews visible independently of alert state. Check the review itself before closing the work item. A [withdrawn review](approval.md) leaves the pending queue. See [Alerting](../upstream/sync-engine/Alerting.md).
+**Composition.** The review owner supplies the identity, eligibility and current disposition. When an assigned reviewer lacks a reminder, raise an [alert](../upstream/sync-engine/Alerting.md) using the review as cause. Replaying that cause returns the same alert even after acknowledgement. Check the [review](approval.md) itself before closing the item. The owner records the decision once and resolves uncertain replies from its record.
 
-**Source comparison.** [Review Queue](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/recipe/review-queue/spec.md). Combine approval and a pending alert when a reviewer must retain a reminder until a decision. A general worklist may also contain unassigned items.
+**Another use.** A repair desk lists unassigned bicycles alongside repairs awaiting parts. Opening a ticket changes nothing. A confirmed pickup removes it from the open list.
+
+**References.** [Alerting](../upstream/sync-engine/Alerting.md) tracks acknowledgement. The [Review Queue](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/recipe/review-queue/spec.md) pairs approval with a pending alert. A worklist can include unassigned items and preserve work after acknowledgement. See [Reuse decisions](../REUSE.md).
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

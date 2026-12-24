@@ -10,7 +10,7 @@ Write one sentence about what a person should be able to do. Include the situati
 
 ## 2. Find an existing behavior
 
-Start with [recipes](recipes/README.md). Open the closest match and follow the relevant concept links. For a single behavior or a gap, search the [index](INDEX.md) or filter [catalog.tsv](catalog.tsv) by name, German term, aliases or purpose. Try booking, claiming or an original design name such as Reserving. Follow the local specification only when its variant fits.
+Start with [recipes](recipes/README.md). Open the closest match and follow the relevant concept links. For a single behavior or a gap, search the [index](INDEX.md) or filter [catalog.tsv](catalog.tsv) by name, German term, aliases or purpose. Try booking, claiming or an original design name such as Reserving. Read the short page first. Follow **Full specification** for the exact behavior of the named variant. The index also links directly to the definitions. Check **Composition** for decisions the application must make.
 
 If the behavior is still missing, check the [current external collections](SOURCES.md) as part of this design task. Agents should start this lookup automatically within their existing access. An earlier search may predate a useful addition.
 

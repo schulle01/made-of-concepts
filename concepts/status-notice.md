@@ -2,14 +2,16 @@
 
 Draw attention to a condition that changes how information should be read.
 
-**State.** Affected item, observed condition, basis, visibility and resolution.
+[Full specification](../upstream/sync-engine/Alerting.md)
 
-**Actions and principle.** Detect a condition, attach a dated notice and update or clear it once the evidence changes.
+**Principle.** A stale-data warning reaches one recipient. Repeating the cause for the same recipient and subject returns the same warning. A different subject conflicts. Only the recipient may acknowledge it. This sets `open` to false. Repeating that cause cannot reopen it.
 
-**Rule and variations.** The message must stay within the evidence. Products choose severity, audience and acknowledgement.
+**Variations.** Choose the severity, audience and acknowledgement policy. A banner that clears on fresh evidence follows a different rule from an addressed alert.
 
-**Acknowledgement required.** Use [Alerting](../upstream/sync-engine/Alerting.md) for this variant. The same recipient and cause identify one alert. A repeat for the same subject returns it. Reusing the cause for a different subject fails. Only the recipient can acknowledge the open alert. Closing sets `open` to false. A replay of that cause does not reopen it.
+**Composition.** The source owner dates and scopes the condition using [freshness evidence](freshness-evidence.md). Acknowledgement establishes that someone saw the notice. The underlying condition can still hold. Give a new occurrence its own cause.
 
-**Application choices.** A stale-data banner can disappear when a fresh check succeeds. Acknowledging a warning records that someone saw it. The data may still be stale.
+**Another use.** A delayed shipment triggers an alert for a dispatcher. Acknowledging the delay closes the alert while the shipment remains late.
+
+**References.** Adopted for addressed alerts. See the [original specification and license](../upstream/README.md).
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

@@ -2,15 +2,17 @@
 
 Determine when a time-bound obligation becomes due.
 
-**State.** Trigger, duration or cutoff, applicable clock and cancellation conditions.
+[Full specification](../upstream/sync-engine/Expiring.md)
 
-**Actions and principle.** Start the period when an event occurs. At the cutoff, check whether the obligation still exists before acting.
+**Principle.** A hold due at noon has lapsed at noon even if no timer has fired. Extending the cutoff changes the answer. Cancelling leaves no deadline.
 
-**Rule and variations.** A signal for a cancelled period cannot trigger action in a later period. Products choose calendars, extensions and consequences.
+**Variations.** Use one cutoff per subject. Choose the initiating event, calendar, extensions and consequences. Both a missing cutoff and a future cutoff give a negative answer to the lapse check.
 
-**One cutoff per subject.** Use [Expiring](../upstream/sync-engine/Expiring.md) for this variant. A hold that expires at noon has lapsed at noon, even if no timer fired. Moving the deadline changes the answer. After cancellation there is no deadline.
+**Composition.** The hold owner supplies the current instant and checks the active hold and its own deadline together. A [timer](timer.md) can wake the owner. A delayed signal for a cancelled hold cannot release its replacement. On-demand checks need no timer.
 
-**Application choices.** Use the hold identity as the subject. Check both the current deadline and the active hold before acting. A missing deadline and a future one both return false for “lapsed”. Only a scheduled cutoff can require a [timer](timer.md). A check on demand needs none.
+**Another use.** An invitation expires at midnight. A replacement invitation gets a fresh identity, so the previous cutoff cannot close it.
+
+**References.** Adopted for one cutoff per subject. See the [original specification and license](../upstream/README.md).
 
 **TypeScript example.** [MIT Sync Engine · in-memory implementation at `86145eb4`](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/concept/expiring/expiring.memory.ts). Compares a supplied instant with a stored cutoff. It does not arrange a wake-up.
 

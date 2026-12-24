@@ -2,15 +2,17 @@
 
 Decide whether an actor may perform an action on a target under the applicable conditions.
 
-**Principle.** An adviser can request an assessment. Access is withdrawn while it runs. The result still matches the case, but the owner refuses to apply it.
+[Full specification](../specifications/Authorizing.md)
 
-**State.** Actor, action, scope, applicable grants and conditions. A delayed operation may also carry the authority under which it started.
+**Principle.** An adviser starts an assessment and later loses the required access. When the result arrives, its [binding](job-binding.md) still matches. The owner denies the update and leaves the case intact.
 
-**Actions.** Grant or withdraw permission. Evaluate the requested action in scope. For delayed changes, check the authority required at acceptance before applying the effect.
+**Variations.** Model each permitted action separately. Decide whether current access suffices or the [original grant](revocation.md) must still hold.
 
-**Rule.** A denied action leaves the protected state unchanged. Permission for one action implies no permission for another. Products decide who may act, the scope and whether an earlier grant must still be valid.
+**Composition.** The policy owner issues and withdraws grants and keeps group-derived permissions current. The protected operation checks the exact actor, action and target together with the effect. A previous answer cannot authorize a later write.
 
-**Two routes to one file.** An owner grants a direct share, then the recipient also joins a permitted group. Removing the direct share changes one grant. Evaluate group membership and the requested action again before claiming access has ended. See [Sharing](../upstream/conceptbox/Sharing.md).
+**Another use.** A direct share and team membership independently permit reading a file. Withdrawing the direct share leaves team access intact. Neither grants editing.
+
+**References.** [Sharing](../upstream/conceptbox/Sharing.md) covers a share. This design checks the remaining routes for the requested action.
 
 **Source comparison.** [Déjà Vu Authorization](https://github.com/deja-vu-platform/deja-vu/blob/f10593a34606de750702037052baa41649e3620b/packages/catalog/authorization/README.md). The owner and viewer distinction fits simple resource sharing. Action-specific permissions and a withdrawn grant on delayed work need additional rules.
 

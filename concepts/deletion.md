@@ -2,15 +2,17 @@
 
 Remove specified material and track what remains to be cleared.
 
-**State.** Scope, affected copies, authority, progress and permitted evidence of completion.
+[Full specification](../upstream/sync-engine/Trashing.md)
 
-**Actions and principle.** Confirm scope, stop further use, remove the material and record any outstanding copies. Complete only when the required removals are confirmed.
+**Principle.** A person removes an item, restores it, then removes it again. Purging that second removal makes restoration impossible. The source calls a kept or restored item active. Its state value is `KEPT`.
 
-**Rule and variations.** Pending removal remains visible. Products define the affected copies and which minimal evidence may remain.
+**Variations.** Choose the undo period, which copies count and the evidence to retain. Immediate removal can skip undo. The specification covers the reversible phase.
 
-**Reversible removal.** Use [Trashing](../upstream/sync-engine/Trashing.md) for this variant. Trash an item, restore it, then trash it again. Purging the second removal makes restoration impossible. Read “active” in the specification as `KEPT`, both before the first removal and after a restore.
+**Composition.** The owner confirms authority and scope, stops ordinary use and assigns each removal its own identity and [deadline](deadline.md). The owner checks the exact pending removal, authority and elapsed deadline atomically with purge. The original `purge(item, at)` alone cannot distinguish a later removal of the same item. Track outstanding copies separately. Only confirmed removal of every required copy establishes completion.
 
-**Application choices.** For delayed cleanup, give each removal its own identity so the first cleanup cannot purge the second removal. Track the deadline and outstanding copies separately. A purge flag alone cannot prove erasure. Skip the undo phase for immediate removal.
+**Another use.** A photo is removed from an album. The undo window closes, but a pending thumbnail removal remains visible until confirmed.
+
+**References.** Adopted for reversible removal. See the [original specification and license](../upstream/README.md).
 
 **Recipe.** [Recoverable deletion](../recipes/recoverable-deletion.md)
 
