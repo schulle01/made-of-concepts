@@ -1,8 +1,12 @@
 # Made of Concepts
 
-![Reservation and Deadline work together to hold a room for five minutes.](assets/hold.svg)
+**Stop reinventing software behavior.** Made of Concepts (MoC) is a library of reusable design concepts, recipes and examples for product teams, developers and AI agents.
 
-**Design how software should behave before deciding how to build it.** Made of Concepts (MoC) is a collection of reusable software design concepts, recipes and examples for product teams, developers and AI agents. Everything here can be read on GitHub. No installation required.
+![Three implementations of a room booking task might return one booking, create a duplicate or report an error on retry. Three designs following the Reservation rule all return the original booking.](assets/same-task.jpg)
+
+The booking went through, but the reply got lost. What should happen when the app tries again? Each ticket above represents a different implementation. The [Reservation](concepts/reservation.md) concept gives them a shared rule. **The same request gets the same booking back.** The code can differ.
+
+Explore the library here on GitHub. No installation required.
 
 [**Try an example**](examples/study-rooms.md) · [**5 recipes**](recipes/README.md) · [**59 concepts**](INDEX.md) · [**Agent guide**](AGENTS.md) · [**Research**](#where-the-ideas-come-from)
 
@@ -23,6 +27,8 @@ Teams face versions of this problem in ticketing, equipment rental and appointme
 | A **concept** | One behavior, its purpose, the state it needs and the actions it allows | [Reservation](concepts/reservation.md) protects the last available room. [Deadline](concepts/deadline.md) determines when the hold lapses. |
 | A **recipe** | How several behaviors cooperate when something happens | [Time-limited holds](recipes/time-limited-holds.md) explains when to release a hold and how to handle a late confirmation. |
 | An **application design** | The owner of each decision, its public operations and its internal collaborators | [Study room booking](examples/study-rooms.md) shows the component diagram, competing requests and what changes if time slots overlap. |
+
+![Reservation and Deadline work together to hold a room for five minutes.](assets/hold.svg)
 
 The five-minute limit belongs to this product. Another product might allow fifteen minutes or require payment. Reusing the design starts with knowing which part can change.
 
