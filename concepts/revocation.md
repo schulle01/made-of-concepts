@@ -2,12 +2,16 @@
 
 End a previously granted authority, including its effect on pending work.
 
-**State.** Grant identity, scope, withdrawal point and outstanding uses.
+[Full specification](../specifications/Revoking.md)
 
-**Actions and principle.** Withdraw the grant, mark its old authority invalid and recheck outstanding work before it acts. Issue a new grant separately if required.
+**Principle.** An export is waiting under a share that the owner withdraws. Granting a new share tomorrow leaves that export blocked. An already committed export remains recorded.
 
-**Rule and variations.** A fresh grant cannot silently revive revoked work. Products define which pending effects must stop or be reconciled.
+**Variations.** Choose where an effect becomes irreversible. Decide which committed effects need [reconciliation](reconciliation.md) or compensation.
 
-**Withdrawing one share.** Revoke one recipient’s share of a file. Other recipients keep theirs. Check any independent access path separately. If the recipient gets a new share tomorrow, a queued export bound to the old grant still needs a fresh decision. See [Sharing](../upstream/conceptbox/Sharing.md).
+**Composition.** The [authorization owner](authorization.md) verifies that a grant exists and covers the proposed use. It records withdrawal and blocks waiting uses together with ending that grant. The effect owner commits once against that same decision. A replay grants no new dispatch. Other access paths are evaluated separately.
+
+**Another use.** Withdrawing a courier’s pickup authority blocks pending pickups under that authority. A parcel already collected needs a separate return decision.
+
+**References.** [Sharing](../upstream/conceptbox/Sharing.md) removes one share. This design also identifies uses bound to that exact share.
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

@@ -2,14 +2,16 @@
 
 Move selected content to the intended destination with a traceable outcome.
 
-**State.** Transfer identity, approved content scope, destination and delivery status.
+[Full specification](../specifications/Transferring.md)
 
-**Actions and principle.** Select content, check the destination, begin delivery and record confirmation or uncertainty. Resolve ambiguous delivery before repeating an irreversible effect.
+**Principle.** An upload starts before its bytes arrive. If the final reply is lost, check the stored file by identity. Storage confirms arrival at that destination. A separate recipient may still need to confirm delivery.
 
-**Rule and variations.** Starting a transfer alone proves neither receipt nor processing. Products choose acknowledgement and cleanup rules.
+**Variations.** Choose what counts as acknowledgement and when to clean up. Here delivery requires a recipient receipt. A storage-only product can stop at confirmed storage. Processing needs separate evidence.
 
-**Staged upload.** An upload can start before its bytes arrive. If the final reply is lost, check the stored file by identity. A completed upload proves storage at that destination. A separate recipient may still need to confirm delivery. The example’s download links work for anyone holding them. Choose access rules for the product separately. See [Storing](../upstream/conceptbox/Storing.md).
+**Composition.** The sender supplies the [selection](selection.md) and checks permission for the destination at dispatch. The destination deduplicates by transfer identity and verifies the exact content. After a lost reply, [reconcile](reconciliation.md) storage and receipt before repeating any irreversible effect. The recipient owns processing.
 
-**Source comparison.** [Déjà Vu Transfer](https://github.com/deja-vu-platform/deja-vu/blob/f10593a34606de750702037052baa41649e3620b/packages/catalog/transfer/README.md). This moves value between accounts. Sending a document can leave the source intact and may require separate confirmation of delivery.
+**Another use.** A print shop stores a poster file in its inbox. The operator’s receipt confirms that the shop received that exact file. Printing and shipping the posters are separate jobs.
+
+**References.** [Storing](../upstream/conceptbox/Storing.md) distinguishes an unfinished upload from a stored file. Its download links work for anyone holding them. Choose access rules separately. [Déjà Vu Transfer](https://github.com/deja-vu-platform/deja-vu/blob/f10593a34606de750702037052baa41649e3620b/packages/catalog/transfer/README.md) moves value between accounts. Sending a document can leave the source intact. See [Reuse decisions](../REUSE.md).
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

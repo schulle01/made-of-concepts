@@ -10,7 +10,7 @@ Write one sentence about what a person should be able to do. Include the situati
 
 ## 2. Find an existing behavior
 
-Start with [recipes](recipes/README.md). Open the closest match and follow the relevant concept links. For a single behavior or a gap, search the [index](INDEX.md) or filter [catalog.tsv](catalog.tsv) by name, German term, aliases or purpose. Try booking, claiming or an original design name such as Reserving. Follow the local specification only when its variant fits.
+Start with [recipes](recipes/README.md). Open the closest match and follow the relevant concept links. For a single behavior or a gap, search the [index](INDEX.md) or filter [catalog.tsv](catalog.tsv) by name, German term, aliases or purpose. Try booking, claiming or an original design name such as Reserving. Read the short page first. Follow **Full specification** for the exact behavior of the named variant. The index also links directly to the definitions. Check **Composition** for decisions the application must make.
 
 If the behavior is still missing, check the [current external collections](SOURCES.md) as part of this design task. Agents should start this lookup automatically within their existing access. An earlier search may predate a useful addition.
 
@@ -27,7 +27,7 @@ Prefer a complete design when it explains the purpose, state, actions and a diff
 | Both designs are useful but disagree. | Keep named variants. Give a scenario that tells the reader which one to choose. |
 | No useful match. | Keep or write an independent design. Record the gap so others can revisit it. |
 
-**For the library.** When redistribution is permitted, include a strong specification unchanged with its [source and license](upstream/README.md). Keep local decisions outside that file. If rights are missing or unclear, link to the source and describe your own requirements independently. See [Contributing](CONTRIBUTING.md).
+**For the library.** When redistribution is permitted, include a strong specification unchanged with its [source and license](upstream/README.md). Keep local decisions outside that file. If rights are missing or unclear, link to the source and describe your own requirements independently. For new or changed local behavior, use the [required concept template](TEMPLATE.md).
 
 **For an application.** Use a recipe to show how behaviors cooperate. Identify who acts, when and under what conditions. A design needs no code or simulation. Choose any implementation separately and check its terms.
 

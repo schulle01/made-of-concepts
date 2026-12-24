@@ -15,7 +15,7 @@ The booking component owns requests, confirmations and cancellations. It keeps a
 ## What happens?
 
 1. A request identifies one unit and one attempt. Repeating the same request returns its recorded outcome without claiming another unit.
-2. For a new attempt, the owner checks the current claim. If it is unconfirmed and its cutoff has passed, the owner releases it. It then grants one new hold if the unit is free. Competing claims cannot both succeed.
+2. For a new attempt, the owner checks the current claim. If it is unconfirmed and the cutoff has been reached, the owner releases it unless consumption remains uncertain. It then grants one new hold if the unit is free. Competing claims cannot both succeed.
 3. A confirmation must name the active hold and arrive before the cutoff. The confirmed booking survives later cleanup of the old deadline.
 
 ## What can go wrong?

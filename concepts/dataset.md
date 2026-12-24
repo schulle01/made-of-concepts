@@ -2,10 +2,16 @@
 
 Supply a defined collection for others to examine or compare.
 
-**State.** Collection identity, scope, observation date, members and known coverage.
+[Full specification](../specifications/Snapshotting.md)
 
-**Actions and principle.** Assemble a snapshot, state what it covers and make that snapshot available to a consumer.
+**Principle.** An analyst receives a partial census of a district. A missing shop remains unknown. A complete census for that district shows the shop absent from the list on that date. Neither result establishes whether it closed.
 
-**Rule and variations.** An incomplete snapshot cannot establish that an omitted member ceased to exist. Products choose delivery format and coverage guarantees.
+**Variations.** Choose the delivery format and coverage guarantees. A sample and a full census can use the same format. A rolling collection needs a rule for each observation date.
+
+**Composition.** The collector supplies members and verifies coverage for the exact scope and date before release. The dataset owner makes the snapshot and coverage available together. Consumers use the snapshot identity once and check it after a lost reply. [Reconcile](reconciliation.md) conflicting observations before acting on an omission.
+
+**Another use.** A partial attendance list leaves an absent name unresolved. A complete list establishes that the person was missing from that session's register.
+
+**References.** The [reuse comparison](../REUSE.md) covers Déjà Vu Property. Object attributes alone cannot establish the extent of a census. See the [reuse decision](../REUSE.md).
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

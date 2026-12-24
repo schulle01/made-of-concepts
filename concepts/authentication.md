@@ -2,14 +2,16 @@
 
 Establish who is participating in an interaction.
 
-**State.** Claimed identity, accepted evidence, verification outcome and validity period.
+[Full specification](../upstream/sync-engine/Authenticating.md)
 
-**Actions and principle.** Receive a claim, check the supplied evidence and establish a verified context or reject the claim. End the context on sign-out.
+**Principle.** A reader changes a password. The new password verifies on the next sign-in. The old one fails, so a claim made with it establishes no identity.
 
-**Rule and variations.** An unverified claim cannot establish the actor. Products choose the evidence and when to check again.
+**Variations.** This variant uses unique usernames and password verification. The length limits belong to this example. When several inputs fail together the original does not specify which refusal takes precedence. The account stays unchanged. External sign-in may delegate evidence checks to a provider.
 
-**Password sign-in.** Use [Authenticating](../upstream/sync-engine/Authenticating.md) for this variant. Registration establishes a unique username. A successful password change invalidates the old password for the next sign-in. An unsuccessful attempt establishes no identity.
+**Composition.** The sign-in owner establishes an actor only after successful verification. Decide separately when to recheck evidence and whether changing a password ends other [sessions](session.md). Sign-out ends the relevant context.
 
-**Application choices.** A product may delegate verification to an identity provider. Decide separately whether changing the password ends existing [sessions](session.md). The example’s length limits are product choices.
+**Another use.** A volunteer portal verifies a coordinator’s account. Permission to edit the rota is a separate [authorization](authorization.md) decision.
+
+**References.** Adopted for password sign-in. See the [original specification and license](../upstream/README.md).
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

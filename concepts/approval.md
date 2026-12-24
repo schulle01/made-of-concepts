@@ -2,17 +2,17 @@
 
 Permit a specific proposal or transition once its conditions hold.
 
-**State.** Subject and revision, approving authority, conditions, evidence and outcome.
+[Full specification](../specifications/SeekingApproval.md)
 
-**Actions and principle.** Check the proposed state, grant or withhold approval and check that the same state is still covered before proceeding.
+**Principle.** A requester withdraws the review of draft 7 and submits it again. A late approval for the withdrawn request fails. The new reviewer can still decide the fresh request.
 
-**Rule and variations.** Approval cannot silently transfer to a changed proposal. Products choose required evidence and who can approve.
+**Variations.** Choose the required evidence and eligible reviewers. Bind the proposal to its revision and scope. Automated decisions need their own policy.
 
-**Assigned reviewer.** Start with [Approving](../upstream/sync-engine/Approving.md) and add the withdrawal rule below. A requester names a different reviewer. Only one review per subject can be pending. The reviewer can approve it or give a reason for rejection. The requester can withdraw it. A second decision fails.
+**Composition.** The requester chooses a different reviewer. Only the requester can withdraw. Only the assigned reviewer can approve or reject. The [publisher](publication.md) checks that the exact proposal remains eligible at release. Approval of draft 7 leaves draft 8 unapproved.
 
-**Local rule for withdrawal.** The source defines a withdrawal action but omits its result from `ReviewStatus`. Add `WITHDRAWN` as a terminal state. Only the requester can move a `PENDING` review to `WITHDRAWN`. Set `decidedAt` to the withdrawal time. Both `_get` and `_history` show that outcome. Remove the review from `_pendingFor` and allow a fresh request for the subject. A late decision on the withdrawn review fails and leaves the new review untouched.
+**Another use.** A manager rejects a travel budget with a reason. The revised amount gets a separate submission. The original rejection remains visible.
 
-**Application choices.** Use the proposal and revision together as the subject. Approval of draft 7 leaves draft 8 unapproved. The owner checks that binding again at publication. Automated approval needs its own decision rule.
+**References.** [Approving](../upstream/sync-engine/Approving.md) defines withdrawal but omits its result from `ReviewStatus`. This local contract makes `WITHDRAWN` terminal, records `decidedAt`, removes it from `_pendingFor` and shows it in `_get` and `_history`. Its submission identity also distinguishes a retry from a new request.
 
 **TypeScript example.** [MIT Sync Engine · in-memory implementation at `86145eb4`](https://github.com/mit-sdg/sync-engine/blob/86145eb4207db15e12e2c56de9f323cadb4e23bd/packages/catalog/entries/concept/approving/approving.memory.ts). Indexes pending reviews by subject and reviewer. Durable storage is a separate choice.
 

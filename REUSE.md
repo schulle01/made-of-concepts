@@ -22,7 +22,7 @@ Use the complete specification for the named variant. The concept page explains 
 
 ## Extend (17)
 
-Keep our design and add a concrete rule or scenario. A linked model covers part of the behavior. Job and Bookmark use original examples with external references.
+Use the local specification for the rule or scenario that goes beyond the comparison. A linked model covers part of the behavior. Job and Bookmark use original examples with external references.
 
 | Concept | Comparison | Decision |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ Keep our design and add a concrete rule or scenario. A linked model covers part 
 
 ## Keep (35)
 
-Keep the current entry. The closest design serves a different purpose or leaves the key decision open.
+Use the independent local specification. The closest design serves a different purpose or leaves the key decision open.
 
 | Concept | Comparison | Decision |
 | --- | --- | --- |
