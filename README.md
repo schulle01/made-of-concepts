@@ -8,7 +8,7 @@ A seat map can look identical in all three designs. The difference is **what you
 
 Explore the library here on GitHub. No installation required.
 
-[**Try an example**](examples/study-rooms.md) · [**5 recipes**](recipes/README.md) · [**59 concepts**](INDEX.md) · [**Agent guide**](AGENTS.md) · [**Research**](#where-the-ideas-come-from)
+[**Try an example**](examples/study-rooms.md) · [**5 recipes**](recipes/README.md) · [**59 concepts**](INDEX.md) · [**Agent guide**](AGENTS.md) · [**Research**](#where-the-ideas-come-from) · [**License**](#license)
 
 ## Why we built this
 
@@ -89,3 +89,13 @@ Our use of **recipes** also draws on the [MIT Sync Engine Catalog](https://githu
 Start with the [index](INDEX.md) or [machine-readable catalog](catalog.tsv). If a behavior is missing, check the [current source collections](SOURCES.md). A direct link and a short explanation of the fit may be all that is needed. A source comparison records what we examined. Entries without one make no claim of novelty.
 
 [Suggest a change](CONTRIBUTING.md) · [Browse sources](SOURCES.md) · [Read the guide](GUIDE.md)
+
+## License
+
+Our concepts, recipes, guides, catalog, diagrams, illustrations and worked design examples are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You can share and adapt them, including commercially. When sharing, credit the creators, link to the source and license, keep supplied notices and indicate any changes.
+
+**Example credit for an adapted concept**
+
+> Adapted from [Reservation](https://github.com/schulle01/made-of-concepts/blob/main/concepts/reservation.md) by Made of Concepts contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Examples changed for ticket sales.
+
+Using a concept alone does not impose a license on your software. We will publish our own example code under the [MIT License](https://opensource.org/license/mit), with a license file alongside the code. Linked code, papers and other third-party materials retain their own terms.
