@@ -13,12 +13,12 @@ The publication component owns the audience-facing version. Reviewers decide on 
 ## What happens?
 
 1. Select a saved revision and the intended destination. Record the review against that revision.
-2. When publication is requested, check that the exact revision and destination remain permitted. Send that candidate for activation.
+2. When publication is requested, check that the exact revision and destination remain permitted. Select one release attempt for that revision and channel. Send it for activation only once.
 3. Report success only when the destination confirms the intended revision. A known rejection leaves the previous publication under its prior conditions.
 
 ## What can go wrong?
 
-A timeout leaves the outcome open. [Reconcile](../concepts/reconciliation.md) the active revision before retrying. A late confirmation for an older request must not displace a newer release.
+A timeout leaves the outcome open. [Reconcile](../concepts/reconciliation.md) the outcome of that exact attempt before retrying. The same edition may already be live from another attempt. A late confirmation for an older request must not displace a newer release.
 
 ## Product choices
 

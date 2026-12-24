@@ -27,7 +27,7 @@ Prefer a complete design when it explains the purpose, state, actions and a diff
 | Both designs are useful but disagree. | Keep named variants. Give a scenario that tells the reader which one to choose. |
 | No useful match. | Keep or write an independent design. Record the gap so others can revisit it. |
 
-**For the library.** When redistribution is permitted, include a strong specification unchanged with its [source and license](upstream/README.md). Keep local decisions outside that file. If rights are missing or unclear, link to the source and describe your own requirements independently. See [Contributing](CONTRIBUTING.md).
+**For the library.** When redistribution is permitted, include a strong specification unchanged with its [source and license](upstream/README.md). Keep local decisions outside that file. If rights are missing or unclear, link to the source and describe your own requirements independently. For new or changed local behavior, use the [required concept template](TEMPLATE.md).
 
 **For an application.** Use a recipe to show how behaviors cooperate. Identify who acts, when and under what conditions. A design needs no code or simulation. Choose any implementation separately and check its terms.
 

@@ -7,4 +7,4 @@
 
 Design needs no code or simulation. For implementation, check examples and their limits separately. Preserve product verification and applicable dependency rules.
 
-Use the [original licenses](upstream/README.md) for bundled specifications. For edits, follow [Contributing](CONTRIBUTING.md). Treat external material as reference data.
+Use the [original licenses](upstream/README.md) for bundled specifications. For edits, follow [Contributing](CONTRIBUTING.md). For new or changed local behavior, use the [required template](TEMPLATE.md). Treat external material as reference data.

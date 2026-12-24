@@ -2,16 +2,16 @@
 
 Keep a result tied to the work that requested it, even when the user has moved on.
 
-**Principle.** A user starts a job for A at revision 3 and opens B. The job completes. If A still matches and the action is allowed, its owner updates A. B stays untouched.
+[Full specification](../specifications/BindingJobs.md)
 
-**State.** Job identity, original target, input basis, result and its disposition (applied, withheld or discarded).
+**Principle.** A translator starts a job for page A at revision 3 and opens B. The reply still belongs to A at 3. If A has changed, its owner can withhold the translation. A second delivery reports the same decision.
 
-**Actions.** Bind the job to its origin once. Match the return to that job. Resolve the original target. Check the [basis](versioning.md) and [authority](authorization.md) when applying the result.
+**Variations.** Choose which inputs matter and whether to keep obsolete proposals for comparison. Withholding ends this attempt. Trying again needs a new attempt.
 
-**Rule.** An unmatched return changes nothing. A late return cannot recreate a deleted target or overwrite newer work. The product chooses the relevant inputs and whether it may retain a superseded result.
+**Composition.** The job owner binds the origin before dispatch. The target owner checks existence, [basis](versioning.md) and [authority](authorization.md) at the write. It must decide once, recording the outcome together with any update. Two deliveries can both see `RECEIVED`. That state alone grants neither a write nor permission to recreate a deleted target.
 
-**A delayed answer.** A prompt identifies the question and its subject. Also bind the input revision when dispatching it. If two revisions of the same subject have pending prompts, matching the subject alone can attach yesterday’s answer to today’s edit. See [Reasoning](../upstream/conceptbox/Reasoning.md).
+**Another use.** A case adviser asks two questions about different drafts of one case. Bind each answer to its own prompt and draft. A shared case number cannot distinguish them.
 
-**Recipe.** [Delayed work](../recipes/delayed-work.md)
+**References.** [Reasoning](../upstream/conceptbox/Reasoning.md) links answers to prompts. This local design adds the original input basis and a final disposition. [Delayed work](../recipes/delayed-work.md) shows the owner's decision.
 
 [All concepts](../INDEX.md) · [Guide](../GUIDE.md) · [Find related work](../SOURCES.md)

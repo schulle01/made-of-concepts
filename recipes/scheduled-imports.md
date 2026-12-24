@@ -22,4 +22,4 @@ A truncated response contains half the usual entries. The owner marks coverage i
 
 ## Product choices
 
-Define what proves completeness, which changes need review and how to resume partial work. An unchanged snapshot can receive new [freshness evidence](../concepts/freshness-evidence.md).
+Define what proves completeness, which changes need review and how to [resume interrupted work](../concepts/resumption.md). An unchanged snapshot can receive new [freshness evidence](../concepts/freshness-evidence.md).

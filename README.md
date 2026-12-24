@@ -98,7 +98,7 @@ See [sources and licenses](SOURCES.md) for the collections, tools and examples w
 
 Start with the [index](INDEX.md) or [machine-readable catalog](catalog.tsv). If a behavior is missing, check the [current source collections](SOURCES.md). Use the [guide](GUIDE.md) to adopt a full design, extend a partial match or document a distinct variant. A source comparison records what we examined. Entries without one make no claim of novelty.
 
-[Suggest a change](CONTRIBUTING.md) · [Browse sources](SOURCES.md) · [Read the guide](GUIDE.md)
+[Suggest a change](CONTRIBUTING.md) · [Concept template and five examples](TEMPLATE.md) · [Browse sources](SOURCES.md) · [Read the guide](GUIDE.md)
 
 ## License
 

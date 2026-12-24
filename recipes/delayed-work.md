@@ -14,7 +14,7 @@ The component responsible for the original item accepts or withholds the result.
 
 1. On request, record the attempt, original item, relevant input revision and authority needed at acceptance.
 2. On return, match the attempt and resolve its original item. An unknown attempt, deleted target or lost authority prevents an update.
-3. At the write boundary, check the basis and permission together with the proposed update. Return a recorded outcome on repeated delivery.
+3. At the write boundary, check that the attempt is still undecided, the basis is current and the action is permitted. Make the update and the final decision together. Return the recorded outcome on repeated delivery.
 
 ## What can go wrong?
 
