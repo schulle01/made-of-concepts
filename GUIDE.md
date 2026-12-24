@@ -1,4 +1,4 @@
-# How to use the Concept Library
+# How to use Made of Concepts
 
 [Made of Concepts](README.md) · [Index](INDEX.md) · [Sources](SOURCES.md)
 
@@ -10,7 +10,9 @@ Write one sentence about what a person should be able to do. Include the situati
 
 ## 2. Find an existing behavior
 
-Search the [index](INDEX.md) and [recipes](recipes/README.md) by purpose and by related words. If an entry is missing or the fit is poor, **check the current versions of the [external collections](SOURCES.md) now**. An earlier search may predate a useful addition. Try terms such as booking, holding and claiming. Search combinations as well as single concepts.
+Start with [recipes](recipes/README.md). Open the closest match and follow the relevant concept links. For a single behavior or a gap, search the [index](INDEX.md) or filter [catalog.tsv](catalog.tsv) by name, German term, aliases or purpose. Try booking, holding and claiming.
+
+If the behavior is still missing, check the [current external collections](SOURCES.md) as part of this design task. Agents should start this lookup automatically within their existing access. An earlier search may predate a useful addition.
 
 Compare the purpose, remembered state, allowed actions and response to a conflict. Ask what would happen on a second request, cancellation or late reply. A short walkthrough is enough for design.
 

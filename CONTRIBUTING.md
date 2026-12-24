@@ -7,4 +7,6 @@ Start with a design question. Look in the [index](INDEX.md), the [recipes](recip
 - **New recipe.** Show the trigger, participants, owner, conditions, outcome and one conflict. Link the concepts used. See [Time-limited holds](recipes/time-limited-holds.md).
 - **Implementation reference.** Link the original code at an identifiable revision. Name the language, what it shows and what it leaves out. Use an existing example when useful.
 
+Keep [catalog.tsv](catalog.tsv) aligned with the entries. Put recipes first. Use the exact path and title, a German term, comma-separated aliases and a short purpose. Keep one row per entry. Check the counts and links in the README after additions.
+
 Use your own words and publicly shareable examples. Keep one subject per file. Check links and make sure a reader can follow the example without private context. A pull request should explain which design question the change helps answer. Small documentation contributions are welcome.

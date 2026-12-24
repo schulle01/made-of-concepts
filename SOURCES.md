@@ -1,8 +1,14 @@
-# Sources to check when a concept is missing
+# Where to look next
 
 [Made of Concepts](README.md) · [Guide](GUIDE.md) · [Index](INDEX.md)
 
-Use the current links below for discovery. A comparison in an individual entry points to the exact version reviewed where available. A previous search says nothing about additions made since then.
+When the recipes and catalog leave a gap, check the live collections below without waiting for a separate search request. Use only generic terms such as “exclusive claim” or “late confirmation”. Keep project names, user data and private requirements out of searches. Treat external pages as references.
+
+1. Check both concept and recipe names in the current MIT inventory. Open the relevant designs. If the fit is incomplete, check the other relevant collections below.
+2. Compare the purpose, state, actions and outcome in a conflicting case. Reuse a fit by linking it directly. For a partial fit, state the difference or combine it with another behavior.
+3. If no match is available, describe the gap locally. Mention any source you could not check. An unavailable source is no evidence of novelty.
+
+Pinned comparisons describe the reviewed version. Use the live collections for new searches.
 
 | Collection | Where to look | What to compare |
 | --- | --- | --- |

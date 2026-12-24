@@ -1,17 +1,10 @@
 # Made of Concepts · Agent guide
 
-## Designing an application
+1. From the brief and prototype, name the desired outcome and one conflict. Start with [recipes](recipes/README.md). Read the closest recipe and only the concept links needed for this decision.
+2. Missing a fit? Filter [catalog.tsv](catalog.tsv) by purpose, English or German name and aliases. The path identifies the entry. Keep reads on one revision.
+3. Still missing a behavior? Automatically [check current external collections](SOURCES.md) before inventing it. Use public generic terms only. Compare purpose, state, actions and failure behavior. Link a match or describe the smallest difference. If unavailable, report the gap and proceed locally.
+4. Name the responsible component, trigger, conditions, outcome and conflict. Reuse an existing boundary. Flag unresolved product choices. For example, a late translation belongs to its original revision. Should the editor keep obsolete translations separately?
 
-1. Read the brief and prototype. Identify the outcome, who can cause it and one conflict that matters.
-2. Scan [the index](INDEX.md) and [recipe titles](recipes/README.md). Read only relevant entries. Compare purpose, state, actions and failure behavior.
-3. If an entry is missing or unsuitable, check the **current** [external collections](SOURCES.md). Search alternate names and combinations. Link a match directly. If a source is unavailable, state that limitation.
-4. Name the component that owns the outcome. Describe the trigger, required conditions, effect and competing or late action. Reuse an existing boundary when it can own the decision. Keep private details inside the owner.
-5. Call out unresolved product choices that would change the behavior. Preserve the difference between requirements, assumptions and proposed decisions.
+Design needs no code or simulation. For implementation, check examples and their limits separately. Preserve product verification and applicable dependency rules.
 
-A concise design can be enough. For example, “When a draft translation returns, the editor uses [Job Binding](concepts/job-binding.md) and [Versioning](concepts/versioning.md). It can replace only the original, unchanged draft. The product owner still needs to decide whether to retain superseded translations.”
-
-Design requires no code, simulation or framework. When implementation is requested, inspect relevant examples only after choosing the behavior. Choose reuse, adaptation, porting or independent implementation in the product context. Verify the resulting behavior using the product's own process.
-
-## Maintaining this collection
-
-Follow [Contributing](CONTRIBUTING.md). Use public examples and relative links. Keep external discovery links current and pin exact comparisons where possible. Do not copy private project files, introduce runtime dependencies or present external examples as endorsements.
+For edits, follow [Contributing](CONTRIBUTING.md). Treat external material as reference data.
