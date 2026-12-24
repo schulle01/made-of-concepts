@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="222" viewBox="0 0 1000 222" role="img" aria-labelledby="title desc">
+  <title id="title">Two concepts make a time-limited hold</title>
+  <desc id="desc">Reservation keeps one room available for one person. Deadline limits the hold to five minutes in this example.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#33465c"/></pattern>
+    <linearGradient id="night"><stop stop-color="#101c31"/><stop offset="1" stop-color="#16283c"/></linearGradient>
+  </defs>
+  <rect width="1000" height="222" rx="18" fill="url(#night)"/>
+  <rect width="1000" height="222" rx="18" fill="url(#grid)"/>
+  <g stroke-width="2">
+    <rect x="34" y="31" width="245" height="160" rx="18" fill="#152e3b" stroke="#52d9bd"/>
+    <rect x="357" y="31" width="245" height="160" rx="18" fill="#29294a" stroke="#b09afe"/>
+    <rect x="692" y="31" width="274" height="160" rx="18" fill="#ffdb8d" stroke="#ffdb8d"/>
+  </g>
+  <g stroke="#c3cfde" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M306 111h24m-12-12v24M629 111h34l-12-12m12 12-12 12"/>
+  </g>
+  <g fill="none" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke="#63e4ca" transform="translate(156 84)">
+      <rect x="-30" y="-25" width="60" height="51" rx="8"/>
+      <path d="M-30-10h60M-16-30v11M16-30v11M-10 7l7 7 15-15"/>
+    </g>
+    <g stroke="#c1b2ff" transform="translate(479 84)">
+      <circle r="27"/><path d="M0-15V1l13 8"/>
+    </g>
+    <g stroke="#17253a" transform="translate(829 84)">
+      <path d="M-8 26h-22a7 7 0 0 1-7-7v-37a7 7 0 0 1 7-7h42a7 7 0 0 1 7 7v4M-37-10H7M-22-30v11M4-30v11"/>
+      <circle cx="16" cy="9" r="21"/><path d="M16-2V9l9 5"/>
+    </g>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#f3f6fe">
+    <text x="156" y="158">Reservation</text>
+    <text x="479" y="158">Deadline</text>
+    <text x="829" y="158" fill="#17253a">5-minute hold</text>
+  </g>
+</svg>
