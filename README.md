@@ -82,7 +82,15 @@ Daniel Jackson’s book [*The Essence of Software: Why Concepts Matter for Great
 | Eagon Meng and colleagues, [*Making Software Meaningful*](https://arxiv.org/abs/2606.11051) | Agree on observable events across the brief, UI and implementation. A publication request and a revision actually becoming visible are different events. |
 | Alcino Cunha, [*Verified LLM-Driven Synthesis for Concept Design*](https://arxiv.org/abs/2607.15718) | Use contrasting scenarios to expose missing decisions. Several designs can satisfy the same rule. The paper studies formal verification. Our walkthroughs are design examples. |
 
-Our use of **recipes** also draws on the [MIT Sync Engine Catalog](https://github.com/mit-sdg/sync-engine/tree/main/packages/catalog). MoC is an independent project. We bring these ideas together with component ownership, hierarchical decomposition and encapsulation, comparisons across collections and a short reading path for agents. You can implement the examples in the stack you already use.
+MoC is an independent project. We bring these ideas together with component ownership, hierarchical decomposition and encapsulation, comparisons across collections and a short reading path for agents. You can implement the examples in the stack you already use.
+
+## Acknowledgements
+
+We thank Daniel Jackson and the MIT Software Design Group for the concept design method, and Santiago Perez De Rosso and the Déjà Vu team for showing how a catalog of concepts can support application design.
+
+Our recipes draw on the [Sync Engine Catalog](https://github.com/mit-sdg/sync-engine/tree/main/packages/catalog) by Barish Namazov and Eagon Meng. Alcino Cunha’s [formal model](https://github.com/alcinocunha/SoftwareConcepts/blob/87d3e6df6eb0af2509da15f2d9b194a6fe6f4489/Concepts/Reservation.md) helped us examine when a reserved resource becomes available again in [Reservation](concepts/reservation.md). We thank the Software Concept Design Forum community for the [Favorite](https://forum.essenceofsoftware.com/t/favorite-media-in-which-a-user-saves-item-for-later-review/30) discussion that helped us distinguish a private [Bookmark](concepts/bookmark.md) from a public vote.
+
+See [sources and licenses](SOURCES.md) for the collections, tools and examples we consulted.
 
 ## Find a missing concept or contribute
 
