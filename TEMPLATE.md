@@ -12,7 +12,7 @@ Copy [Versioning](concepts/versioning.md) into `concepts/<slug>.md`. Keep the fi
 - **Full specification.** Link directly to the definition below.
 - **Principle.** Show the decisive case in everyday language.
 - **Variations.** Name product choices and what would require a different rule.
-- **Composition.** Who supplies each outside fact, when must it hold, and who owns the final effect? Link related concepts or a recipe.
+- **Composition.** Who supplies each outside fact, when must it hold, and who owns the final effect? Who prevents duplicate effects and resolves uncertain outcomes? Link related concepts or a recipe.
 - **Another use.** Map the same rule to a second setting. If it breaks, narrow the claim.
 - **References.** Identify the closest design and decisive difference, or record the gap. Link existing implementation examples with their limits when useful.
 
@@ -31,7 +31,7 @@ What useful capability would be lost or what failure could occur without this me
 
 ## Principle
 
-Show a starting situation, who acts, what changes and what someone observes. Include the conflict that explains the rule.
+Show a starting situation, who acts, what changes and what someone observes. Include a conflict when it explains the purpose.
 
 ## Types
 

@@ -1,6 +1,6 @@
 # Resumption · Wiederaufnahme
 
-Find interrupted work and determine whether it is safe to continue.
+Assign one restart point to one worker after the effect of an interrupted step is known.
 
 [Full specification](../specifications/Resuming.md)
 

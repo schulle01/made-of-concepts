@@ -13,7 +13,7 @@ Start with a [recipe](recipes/README.md) for a whole interaction. Search below b
 | [Job Binding](concepts/job-binding.md) | Auftragsbindung | Keep a result tied to the work that requested it, even when the user has moved on. |
 | [Versioning](concepts/versioning.md) | Versionierung | Distinguish states of the same object so work based on one state cannot silently replace another. |
 | [Authorization](concepts/authorization.md) | Autorisierung | Decide whether an actor may perform an action on a target under the applicable conditions. |
-| [Publication](concepts/publication.md) | Veröffentlichung | Make a chosen revision available to an audience while work on other revisions continues. |
+| [Publication](concepts/publication.md) | Veröffentlichung | Identify the last confirmed edition for an audience and destination while work on other revisions continues. |
 
 ## Workspace and interaction
 
@@ -83,7 +83,7 @@ Start with a [recipe](recipes/README.md) for a whole interaction. Search below b
 | [Timer](concepts/timer.md) | Zeitgeber | Notify a responsible component when a given time is reached. |
 | [Worklist](concepts/worklist.md) | Arbeitsliste | Keep outstanding items visible and selectable for action. |
 | [Continuation](concepts/continuation.md) | Fortsetzung | Carry an unfinished task forward from known progress. |
-| [Resumption](concepts/resumption.md) | Wiederaufnahme | Find interrupted work and determine whether it is safe to continue. |
+| [Resumption](concepts/resumption.md) | Wiederaufnahme | Assign one restart point to one worker after the effect of an interrupted step is known. |
 | [Report](concepts/report.md) | Bericht | Summarize what happened within a defined scope and period. |
 
 ## Model access and external services

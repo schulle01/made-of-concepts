@@ -7,7 +7,7 @@ recipes/recoverable-deletion.md	Recoverable deletion	Widerrufbare Löschung	undo
 concepts/job-binding.md	Job Binding	Auftragsbindung	request correlation, late result, Auftragszuordnung, Reasoning, BindingJobs	Apply a result only to its original target and basis
 concepts/versioning.md	Versioning	Versionierung	revision, snapshot, Fassung	Detect stale changes and distinguish earlier states
 concepts/authorization.md	Authorization	Autorisierung	permission, access control, Berechtigung, Sharing	Decide who may act now
-concepts/publication.md	Publication	Veröffentlichung	publish, activation, Freischaltung, Publishing	Control which revision reaches an audience
+concepts/publication.md	Publication	Veröffentlichung	publish, activation, Freischaltung, Publishing	Keep the last confirmed edition per audience and destination
 concepts/conversation.md	Conversation	Konversation	thread, chat, Gesprächsverlauf, Commenting	Keep an exchange understandable across visits
 concepts/template.md	Template	Vorlage	preset, starter, Muster	Start from a reusable example
 concepts/navigation.md	Navigation	Navigation	focus, wayfinding, Tastatursteuerung	Move between views while retaining orientation
@@ -47,7 +47,7 @@ concepts/scheduling.md	Scheduling	Zeitplanung	recurrence, calendar, Terminplanun
 concepts/timer.md	Timer	Zeitgeber	trigger, wake-up, Fälligkeit	Notify an owner when a time arrives
 concepts/worklist.md	Worklist	Arbeitsliste	queue, backlog, Warteschlange, Alerting	Keep open items visible for action
 concepts/continuation.md	Continuation	Fortsetzung	checkpoint, continue, Weiterarbeit	Advance from confirmed progress
-concepts/resumption.md	Resumption	Wiederaufnahme	resume, restart, Wiederanlauf, Resuming	Find interrupted work and check for safe continuation
+concepts/resumption.md	Resumption	Wiederaufnahme	resume, restart, Wiederanlauf, Resuming	Assign a restart once the previous effect is known
 concepts/report.md	Report	Bericht	summary, totals, Auswertung, Tallying	Summarize results with unresolved exceptions
 concepts/configuration.md	Configuration	Konfiguration	settings, profile, Einstellungen	Resolve settings for a context
 concepts/session.md	Session	Sitzung	context, binding, Sitzungsbindung, Sessioning	Keep context consistent across related interactions
